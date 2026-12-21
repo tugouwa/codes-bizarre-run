@@ -14,7 +14,7 @@ export type ToolRow = {
 type Props = {
   columns: string[];
   title: string;
-  hint: string;
+  hint?: string;
   caption: string;
   rows: ToolRow[];
   dateText: string;
@@ -146,13 +146,15 @@ export default function CodesTable({ columns, title, hint, caption, rows, dateTe
           onChange={(event) => setQuery(event.target.value)}
           placeholder={strings.searchPlaceholder}
           aria-label={strings.searchLabel}
+          data-tool-input="query"
         />
         <p className="ss-count" role="status">
           {countText}
         </p>
       </div>
-      {filtered.length > 0 ? (
-        <table className="codes">
+      <div className="codes-output" data-tool-output>
+        {filtered.length > 0 ? (
+          <table className="codes">
           <caption className="sr-only">{caption}</caption>
           <thead>
             <tr>
@@ -220,21 +222,22 @@ export default function CodesTable({ columns, title, hint, caption, rows, dateTe
             })}
           </tbody>
         </table>
-      ) : (
-        <div className="codes-empty">
-          <strong>{strings.emptyTitle}</strong>
-          <p>{strings.emptyBody}</p>
-          <button type="button" onClick={() => setQuery("")}>
-            {strings.clearSearch}
-          </button>
-        </div>
-      )}
+        ) : (
+          <div className="codes-empty">
+            <strong>{strings.emptyTitle}</strong>
+            <p>{strings.emptyBody}</p>
+            <button type="button" onClick={() => setQuery("")}>
+              {strings.clearSearch}
+            </button>
+          </div>
+        )}
+      </div>
       {notice ? (
         <p className={notice.tone === "ok" ? "tool-note ok" : "tool-note error"} role="status">
           {notice.text}
         </p>
       ) : null}
-      <p className="tool-hint">{hint}</p>
+      {hint ? <p className="tool-hint">{hint}</p> : null}
     </div>
   );
 }

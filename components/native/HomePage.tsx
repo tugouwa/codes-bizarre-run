@@ -104,16 +104,16 @@ export default function HomePage({ route, content, config }: PageProps) {
               <CodesTable
                 columns={liveTable.columns}
                 title={liveSection.title}
-                hint={liveSection.body}
                 caption={liveTable.caption ?? liveSection.title}
                 rows={liveRows}
                 dateText={checkedText}
                 strings={strings}
               />
             ) : null}
-            <p className="ss-hero-intro">
-              <Md text={content.heroText} />
-            </p>
+            <div className="ss-hero-intro">
+              {liveSection ? <p><Md text={liveSection.body} /></p> : null}
+              <p><Md text={content.heroText} /></p>
+            </div>
           </div>
         </div>
 
