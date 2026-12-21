@@ -42,6 +42,12 @@ body {
 
 .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
 
+/* Our pages draw their own lines with .wrap: every direct child of main
+   spans the frame's full column. frame.css would otherwise seat them in its
+   inset feature column (16px gutter at 390px) and double-pad the .wrap edge,
+   putting main content at x=36 while the chrome sits at x=20. */
+:where(main) > * { grid-column: full; }
+
 h1, h2, h3 { font-family: var(--heading-font); font-weight: 700; line-height: 1.15; letter-spacing: -0.01em; margin: 0; }
 p { margin: 0; }
 a { color: var(--accent); }
@@ -53,14 +59,17 @@ img { max-width: 100%; height: auto; display: block; }
   overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
 }
 
-/* skip link — first focusable thing on every page */
+/* skip link — first focusable thing on every page; held just above the
+   viewport at rest (x never leaves the page edge), slides in on focus */
 .ss-skip {
-  position: absolute; left: -9999px; top: 0; z-index: 100;
+  position: absolute; left: 0; top: 0; z-index: 100;
+  transform: translateY(-130%);
+  transition: transform 0.15s ease;
   background: var(--accent); color: var(--on-accent);
   font-weight: 700; font-size: 15px;
   padding: 10px 16px; border-radius: 0 0 var(--radius-sm) 0;
 }
-.ss-skip:focus { left: 0; }
+.ss-skip:focus { transform: translateY(0); }
 
 /* header */
 .ss-header { position: relative; background: var(--background); border-bottom: 1px solid var(--line); }
@@ -251,11 +260,15 @@ th[aria-sort] .sort-btn, th[aria-sort] > span { color: var(--accent); }
 .page-head h1 { font-size: clamp(30px, 4vw, 42px); font-weight: 800; max-width: 800px; margin-bottom: 10px; }
 .page-lede { color: var(--text-dim); font-size: 17px; max-width: 68ch; }
 
-.prose { max-width: 760px; }
+/* Inner pages: one centred reading column. The page head, the policy
+   sections and the closing band share it, so every heading on the page
+   starts on one edge; the chrome keeps the full container. */
+.page-head .wrap, .prose .wrap { max-width: 760px; }
+main:has(.prose) .closing-band .wrap { max-width: 760px; }
 .prose-sec { margin-top: 26px; }
 .prose-sec h2 { font-size: clamp(21px, 2.2vw, 25px); margin-bottom: 8px; }
 .prose-sec p { color: var(--text); font-size: 16px; max-width: 72ch; margin-bottom: 10px; }
-.prose-sec .item { margin-top: 14px; }
+.prose-sec .item { margin-top: 18px; }
 .prose-sec .item h3 { font-size: 16.5px; margin-bottom: 4px; }
 .prose-sec .item p { color: var(--text-dim); margin-bottom: 8px; }
 
@@ -314,6 +327,7 @@ th[aria-sort] .sort-btn, th[aria-sort] > span { color: var(--accent); }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  .ss-skip { transition: none; }
   .faq-list summary::after { transition: none; }
   .btn-primary:active, .copy-btn:active, .codes-empty button:active, .chip:active { transform: none; }
 }

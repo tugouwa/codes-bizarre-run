@@ -1,12 +1,17 @@
+"use client";
+
 import { SiteEvents } from "@/components/SiteEvents";
+import { usePathname } from "next/navigation";
 import type { Route, SiteConfig } from "@/lib/site-config";
 import { uiStringsFor } from "@/lib/ui-strings";
 
 // The site's chrome: header and footer, styled in the site's own system
 // (app/globals.css). Every page renders <SiteHeader/> first and
 // <SiteFooter/> last, so the skip link and the kit's SiteEvents land on
-// every page. Nav links carry aria-current="page" on their own route; the
-// footer carries every published page from config.footerGroups.
+// every page. aria-current comes from usePathname (with the page's route
+// as the prerender fallback), so it never depends on a page passing
+// currentPath; the footer carries every published page from
+// config.footerGroups.
 
 function samePath(a: string, b: string): boolean {
   const clean = (value: string) => {
@@ -17,8 +22,18 @@ function samePath(a: string, b: string): boolean {
   return clean(a) === clean(b);
 }
 
-export function SiteHeader({ config, route }: { config: SiteConfig; route: Route }) {
+export function SiteHeader({
+  config,
+  route,
+  currentPath,
+}: {
+  config: SiteConfig;
+  route: Route;
+  currentPath?: string;
+}) {
   const strings = uiStringsFor(config.language);
+  const pathname = usePathname();
+  const path = pathname ?? currentPath ?? route.path;
   return (
     <>
       <a className="ss-skip" href="#main">{strings.skipToContent}</a>
@@ -34,7 +49,7 @@ export function SiteHeader({ config, route }: { config: SiteConfig; route: Route
               <a
                 key={link.href}
                 href={link.href}
-                aria-current={samePath(link.href, route.path) ? "page" : undefined}
+                aria-current={samePath(link.href, path) ? "page" : undefined}
               >
                 {link.label}
               </a>
