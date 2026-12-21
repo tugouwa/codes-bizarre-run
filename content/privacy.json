@@ -24,6 +24,11 @@
       "id": "rights-and-requests",
       "title": "Your rights",
       "body": "You can ask what a message you sent contains, or have it deleted, through the same form on [the contact page](/contact/). The laws of your home country apply where they are stricter than this policy, and the use of this site is governed by [its terms](/terms/)."
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Nothing on this site processes or uploads a file: reading the codes, searching and copying all happen in your browser, and no job is recorded on the server. The only data the site keeps is the contact-form message described above — never a file's content or name."
     }
   ],
   "schema": {

@@ -61,3 +61,15 @@ binding = "CF_VERSION_METADATA"
 [env.production.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-5d815e2d-2c9-codes-bizarre-r.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+
+# Contact-form storage (D1), separate preview from production for QA data
+# isolation. Tables: migrations/0001_contact_messages.sql.
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "codes-bizarre-run-preview"
+database_id = "8d3889f8-b239-4777-9e53-2b2d2436969f"
+
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "codes-bizarre-run-production"
+database_id = "db20cb6d-1e9b-4500-aaed-4409f1e7fe25"

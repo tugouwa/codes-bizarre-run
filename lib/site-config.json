@@ -159,6 +159,10 @@
   {
     "label": "Codes",
     "href": "/"
+  },
+  {
+    "label": "Contact",
+    "href": "/contact/"
   }
 ],
   "navGroups": [],
@@ -807,8 +811,8 @@
   "billingE2E": false,
   "backendMode": "WORKER_REQUIRED"
 },
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=Asap:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Saira:wght@400;700&display=swap"],
-  "ogImage": "/images/home-hero.png",
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Asap:wght@400;600;700&display=swap","https://fonts.googleapis.com/css2?family=Saira:wght@600;700;800&display=swap"],
+  "ogImage": "/images/slots/home-hero.jpg",
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
   {

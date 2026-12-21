@@ -196,13 +196,72 @@ async function retainedStyle(request, response, env, ctx) {
   return response;
 }
 
+// POST /api/_site/contact — the contact form's endpoint (backend contract).
+// Messages land in D1 as the owner's queue; the rate limit is 5 messages per
+// hour per IP, counted over this table itself so no counter state is kept.
+// Any other method redirects to the contact page, never raw JSON.
+async function handleContact(request, env) {
+  if (request.method !== "POST") {
+    return Response.redirect(new URL("/contact/", request.url).toString(), 302);
+  }
+  const json = (status, body) =>
+    new Response(JSON.stringify(body), {
+      status,
+      headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" },
+    });
+  if (!env.DB) return json(503, { ok: false, error: "storage_unavailable" });
+  let form;
+  try {
+    form = await request.formData();
+  } catch {
+    return json(400, { ok: false, error: "invalid_input" });
+  }
+  const field = (key) => String(form.get(key) ?? "").trim();
+  const name = field("name").slice(0, 100);
+  const email = field("email").slice(0, 200);
+  const message = field("message").slice(0, 4000);
+  const context = field("context").slice(0, 200);
+  if (message.length < 10) return json(400, { ok: false, error: "invalid_input" });
+  if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return json(400, { ok: false, error: "invalid_input" });
+  const ip = request.headers.get("CF-Connecting-IP") ?? "unknown";
+  const ipHash = await sha256Hex(`${ip}:yba-codes-contact`);
+  const windowStart = new Date(Date.now() - 60 * 60 * 1000).toISOString();
+  const recent = await env.DB
+    .prepare("SELECT COUNT(*) AS n FROM shipsite_contact_messages WHERE ip_hash = ?1 AND created_at >= ?2")
+    .bind(ipHash, windowStart)
+    .first();
+  if ((recent?.n ?? 0) >= 5) return json(429, { ok: false, error: "rate_limited" });
+  const id = `cm_${crypto.randomUUID()}`;
+  await env.DB
+    .prepare(
+      "INSERT INTO shipsite_contact_messages (id, name, email, message, context, ip_hash, created_at) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7)",
+    )
+    .bind(id, name || null, email || null, message, context || null, ipHash, new Date().toISOString())
+    .run();
+  return json(200, { ok: true, id });
+}
+
+async function sha256Hex(input) {
+  const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(input));
+  return [...new Uint8Array(digest)].map((byte) => byte.toString(16).padStart(2, "0")).join("");
+}
+
 export default {
   async fetch(request, env, ctx) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
-    const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
+    // The site's own API sits beside the static asset layer: the contact form
+    // posts here, and a visitor who opens the address by hand gets the contact
+    // page rather than raw JSON or an error (backend contract).
+    const requestUrl = new URL(request.url);
+    let response;
+    if (requestUrl.pathname === "/api/_site/contact") {
+      response = await handleContact(request, env);
+    } else {
+      response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
+    }
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
     if (cacheControl) headers.set("Cache-Control", cacheControl);
