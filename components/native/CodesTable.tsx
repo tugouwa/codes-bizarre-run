@@ -18,7 +18,6 @@ type Props = {
   caption: string;
   rows: ToolRow[];
   dateText: string;
-  today: string;
   strings: UiStrings;
 };
 
@@ -36,7 +35,7 @@ function sourceLabel(url: string): string {
 // with a visible confirmation, and the one-click "expired?" report that
 // drops a message into the owner's queue (the site's contact backend) and
 // marks the row "under review" for this visitor at once.
-export default function CodesTable({ columns, title, hint, caption, rows, dateText, today, strings }: Props) {
+export default function CodesTable({ columns, title, hint, caption, rows, dateText, strings }: Props) {
   const [query, setQuery] = useState("");
   const [copied, setCopied] = useState<string | null>(null);
   const [notice, setNotice] = useState<{ text: string; tone: "ok" | "error" } | null>(null);
@@ -111,7 +110,10 @@ export default function CodesTable({ columns, title, hint, caption, rows, dateTe
       const body = new FormData();
       body.set("name", "");
       body.set("email", "");
-      body.set("message", `Code ${code} was reported as expired from the codes list on ${today}.`);
+      body.set(
+        "message",
+        `Code ${code} was reported as expired from the codes list on ${new Date().toISOString().slice(0, 10)}.`,
+      );
       body.set("context", `report-expired-code:${code}`);
       const response = await fetch("/api/_site/contact", { method: "POST", body });
       if (!response.ok) throw new Error(String(response.status));

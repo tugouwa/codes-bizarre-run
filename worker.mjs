@@ -241,6 +241,65 @@ async function handleContact(request, env) {
   return json(200, { ok: true, id });
 }
 
+// POST /api/_site/events — the measurement kit's sink. The kit posts one
+// event at a time ({name, path, props, sid}); a session id arrives only
+// from a consented session, aggregate events carry none and none is kept
+// for them (no identifiers, no attempt ids, no reference keys). Odd
+// payloads and failed writes never reach the page as errors: an event
+// that cannot be kept is dropped with 204. Any other method sends the
+// visitor who opened the address by hand to the home page, never raw JSON.
+async function handleEvents(request, env) {
+  if (request.method !== "POST") {
+    return Response.redirect(new URL("/", request.url).toString(), 302);
+  }
+  const accepted = new Response(null, { status: 204, headers: { "Cache-Control": "no-store" } });
+  let event;
+  try {
+    event = await request.json();
+  } catch {
+    return accepted;
+  }
+  const name = typeof event?.name === "string" ? event.name.trim().toLowerCase() : "";
+  if (!/^[a-z][a-z0-9_]{1,39}$/.test(name)) return accepted;
+  const path = typeof event?.path === "string" ? event.path.slice(0, 300) : "";
+  const sid =
+    typeof event?.sid === "string" && /^[0-9a-f]{8,32}$/.test(event.sid) ? event.sid : null;
+  let props = null;
+  if (event?.props && typeof event.props === "object" && !Array.isArray(event.props)) {
+    props = {};
+    for (const [key, value] of Object.entries(event.props).slice(0, 40)) {
+      // Aggregate events keep no identifiers at all: drop any reference
+      // key that could link an event back to a visitor or a session.
+      if (!sid && /attempt|order|reference|session/i.test(key)) continue;
+      props[key.slice(0, 60)] =
+        typeof value === "string"
+          ? value.slice(0, 200)
+          : typeof value === "number" || typeof value === "boolean"
+            ? value
+            : null;
+    }
+  }
+  if (!env.DB) return accepted;
+  try {
+    await env.DB
+      .prepare(
+        "INSERT INTO shipsite_events (id, name, path, props, sid, created_at) VALUES (?1, ?2, ?3, ?4, ?5, ?6)",
+      )
+      .bind(
+        `ev_${crypto.randomUUID()}`,
+        name,
+        path || null,
+        props ? JSON.stringify(props) : null,
+        sid,
+        new Date().toISOString(),
+      )
+      .run();
+  } catch {
+    /* A failed write must never surface to the page. */
+  }
+  return accepted;
+}
+
 async function sha256Hex(input) {
   const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(input));
   return [...new Uint8Array(digest)].map((byte) => byte.toString(16).padStart(2, "0")).join("");
@@ -259,6 +318,8 @@ export default {
     let response;
     if (requestUrl.pathname === "/api/_site/contact") {
       response = await handleContact(request, env);
+    } else if (requestUrl.pathname === "/api/_site/events") {
+      response = await handleEvents(request, env);
     } else {
       response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
     }

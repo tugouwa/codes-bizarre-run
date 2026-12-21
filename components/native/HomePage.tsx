@@ -84,7 +84,6 @@ export default function HomePage({ route, content, config }: PageProps) {
   const liveRows = liveTable ? toToolRows(liveTable) : [];
   const checkedText = formatDate(liveTable?.lastCheckedAt);
   const figure = content.sections.find((section) => section.image)?.image;
-  const today = new Date().toISOString().slice(0, 10);
 
   return (
     <>
@@ -109,7 +108,6 @@ export default function HomePage({ route, content, config }: PageProps) {
                 caption={liveTable.caption ?? liveSection.title}
                 rows={liveRows}
                 dateText={checkedText}
-                today={today}
                 strings={strings}
               />
             ) : null}
