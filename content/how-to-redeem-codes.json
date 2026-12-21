@@ -1,0 +1,116 @@
+{
+  "title": "How to Redeem Codes in YBA — Step-by-Step Guide",
+  "description": "A step-by-step guide to redeeming codes in Your Bizarre Adventure: where the settings menu is, what to do when a code fails, and how to catch new codes fast.",
+  "h1": "How to Redeem Codes in Your Bizarre Adventure",
+  "heroText": "To redeem a code in YBA, launch the game and wait until your character spawns, tap the three-line menu icon in the bottom-right of the screen, open Settings, and type the code into the redemption box at the bottom of the panel. That is the whole process — the rest of this page walks through each step, shows what to do when a code fails, and explains how to catch new codes before they retire. This guide is checked against the live game and kept current with [the code list on the homepage](/), where every code carries its own status badge and last-checked date.",
+  "ctas": [
+    {
+      "label": "Grab a working code first",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "redemption-steps",
+      "title": "Redeeming a code, step by step",
+      "body": "The whole redemption happens inside the game's settings panel. The one detail most first attempts miss is the very first step: codes cannot be redeemed from the Roblox main menu, so make sure you are fully loaded into Your Bizarre Adventure before you start.",
+      "items": [
+        {
+          "title": "1. Launch YBA and wait until you spawn",
+          "body": "Open Your Bizarre Adventure from Roblox and stay on the loading screen until your character appears in the world. The settings panel has no code box before you spawn, so a code typed too early will simply go nowhere."
+        },
+        {
+          "title": "2. Tap the three-line menu icon in the bottom-right",
+          "body": "Once in the game, look at the bottom-right corner of the screen for a small icon of three stacked lines. It sits in the same place on phones and on PC, so whichever you play on, that corner is where you tap or click."
+        },
+        {
+          "title": "3. Open Settings",
+          "body": "The menu icon opens the game's main menu. From there, choose Settings — the code redemption box lives inside that panel, not on the main menu itself."
+        },
+        {
+          "title": "4. Find the code box at the bottom of the panel",
+          "body": "Scroll to the bottom of the Settings panel and you will find the code redemption box. Type or paste the code in exactly as written and confirm. A success message confirms the reward has been added to your account."
+        },
+        {
+          "title": "A worked example, from list to reward",
+          "body": "Say you are mid-game and want a fresh code. Open [the homepage list](/) in a second tab, find a row whose status badge reads Active and whose last-checked date is recent, and copy the code text exactly. Back in YBA, open Settings, paste it into the box at the bottom of the panel, and confirm — the success message tells you it worked. If that same row's badge had read Expired, the better move is to skip it entirely and try another, because a code that failed for the last person who checked it will fail for you too."
+        }
+      ]
+    },
+    {
+      "id": "code-rules",
+      "title": "Two rules about the codes themselves",
+      "body": "Two properties of YBA codes explain most failed redemptions, and both are worth knowing before you type anything."
+    },
+    {
+      "id": "case-sensitivity",
+      "title": "Codes are case sensitive",
+      "body": "A code must be entered with exactly the capitalisation it was released with. If the official announcement shows a code in all capitals, typing it in lowercase counts as a different, invalid string. When you copy a code from the homepage list rather than retyping it, this problem disappears on its own — the text arrives exactly as checked."
+    },
+    {
+      "id": "one-redeem-per-account",
+      "title": "Each code works once per account",
+      "body": "A code redeems a single time on each account. Redeeming it again returns the 'already used' response, and no amount of retrying changes that. This is also why an old code remembered from a previous session may legitimately fail: if you already claimed it, the game has no second reward to give."
+    },
+    {
+      "id": "finding-the-menu",
+      "title": "Where the code box lives, in seconds",
+      "body": "Players most often go looking for the redemption box mid-game, so here is the location without the walkthrough. On both mobile and PC, the three-line menu icon sits in the bottom-right corner of the screen while you are in the world. Tap it, open Settings, and the code box is at the bottom of that panel. The corner position never moves, so once you have found it once, finding it again takes seconds."
+    },
+    {
+      "id": "troubleshooting",
+      "title": "When a code fails",
+      "body": "A failed redemption always comes back with one of three messages, and each one points to a different cause. Reading the message first saves you from guessing.",
+      "items": [
+        {
+          "title": "'Invalid code'",
+          "body": "This usually means a typo or the wrong capitalisation rather than a dead code. Check the string character by character against the source — an extra space at the end of a paste, a swapped letter, or lowercase where the original used capitals all produce this message. Retype it carefully, or copy it fresh from the homepage list, and try once more."
+        },
+        {
+          "title": "'Expired' or 'code has expired'",
+          "body": "This message means the developers have retired the code. Retirements are not scheduled: a code can be dropped at any update, with no announced end date in advance, so a code that worked last week can legitimately fail today. Before spending more attempts on it, check [the expired codes list on the homepage](/) — if the code appears there with an Expired badge, the message confirmed what the list already showed, and the fix is simply to pick a code still marked Active."
+        },
+        {
+          "title": "'Already used'",
+          "body": "This means the code is alive but your account has claimed it before — the one-redemption-per-account rule at work. There is nothing to fix here; the reward was already delivered the first time. If you are sure you never redeemed it on this account, double-check you are logged into the character and account you intended."
+        }
+      ]
+    },
+    {
+      "id": "what-codes-give",
+      "title": "What you get for redeeming",
+      "body": "Knowing what the rewards are makes the two-minute detour into Settings worth it. YBA codes generally hand out items and boosts that would otherwise take play time to earn: Rokakaka fruit, which lets you obtain a stand or reroll the one you have; arrows, including the Lucky Arrow; and EXP boosts to speed up levelling. In other words, a working code can hand you a fresh stand attempt or a training head start for free — which is exactly why it is worth typing them in correctly the first time."
+    },
+    {
+      "id": "redeem-fast",
+      "title": "Move quickly on new codes",
+      "body": "The single best habit in YBA code hunting is speed. Developers can retire a code at any update, without warning, so the window between a code dropping and it going quiet can be short. When a new code appears, redeem it the same session rather than saving it for later — there is no benefit to waiting and a real cost if an update lands first.",
+      "items": [
+        {
+          "title": "Let the badges do the checking for you",
+          "body": "You do not have to guess which codes are still alive. [The homepage list](/) shows a status badge on every code together with the date it was last checked, so an Active badge dated recently is the strongest signal a code will redeem — and anything marked Expired can be passed over without wasting a trip into the Settings menu."
+        }
+      ]
+    },
+    {
+      "id": "independence-note",
+      "title": "A note on independence",
+      "body": "Yba Codes is an unofficial fan reference, run independently and not affiliated with, sponsored by or endorsed by the developers of Your Bizarre Adventure or Roblox. The site lists codes for you to redeem inside the game yourself — it never asks for account credentials and cannot redeem anything on your behalf. Questions or corrections go through [the contact page](/contact/), and the full terms live on [the terms of use page](/terms/)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Where exactly is the code redemption box in YBA?",
+      "answer": "Inside the game, tap the three-line menu icon in the bottom-right corner of the screen, open Settings, and scroll to the bottom of the panel — the code box sits there. It only appears once your character has spawned; it is not available from the Roblox main menu."
+    },
+    {
+      "question": "Why does a code I just typed say it has expired?",
+      "answer": "Because the developers retired it — retirements happen at any update with no announced end date, so a code shared recently can already be dead by the time you type it. Confirm it on the expired codes list on the homepage, then switch to a code still showing an Active badge."
+    },
+    {
+      "question": "Can I redeem a code more than once?",
+      "answer": "No. Every code can be redeemed one time per account. Trying it again returns an 'already used' message, and the game will not issue the reward a second time on the same account."
+    }
+  ]
+}

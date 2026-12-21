@@ -153,12 +153,27 @@
       "copyContractRef": "copy:08cb703aa0e68b8e9a71af44bb51b2dd23926e896c9320f4cc26e2d121982fd4",
       "verdict": "not_applicable",
       "lastModified": "2026-12-21"
+    },
+    {
+      "path": "/how-to-redeem-codes/",
+      "contentKey": "how-to-redeem-codes",
+      "role": "guide",
+      "title": "How to Redeem Codes in YBA — Step-by-Step Guide",
+      "description": "A step-by-step guide to redeeming codes in Your Bizarre Adventure: where the settings menu is, what to do when a code fails, and how to catch new codes fast.",
+      "index": true,
+      "navLabel": "How to redeem",
+      "lastModified": "2026-12-21",
+      "canonical": "/how-to-redeem-codes/"
     }
   ],
   "nav": [
     {
       "label": "Codes",
       "href": "/"
+    },
+    {
+      "label": "How to redeem",
+      "href": "/how-to-redeem-codes/"
     },
     {
       "label": "Contact",
@@ -833,6 +848,10 @@
         {
           "label": "Working codes",
           "href": "/"
+        },
+        {
+          "label": "How to redeem",
+          "href": "/how-to-redeem-codes/"
         }
       ]
     },
@@ -863,5 +882,8 @@
       ]
     }
   ],
-  "footerNote": "Yba Codes is an independent fan reference run by its owner, with no affiliation, sponsorship or endorsement from the developers of Your Bizarre Adventure or Roblox. Codes can expire at any time — the date on each row is the day we last verified it."
+  "footerNote": "Yba Codes is an independent fan reference run by its owner, with no affiliation, sponsorship or endorsement from the developers of Your Bizarre Adventure or Roblox. Codes can expire at any time — the date on each row is the day we last verified it.",
+  "analyticsTags": {
+    "ga4": "G-G4MHCM3VZB"
+  }
 }
