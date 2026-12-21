@@ -1,0 +1,42 @@
+{
+  "title": "Terms of Use — Yba Codes",
+  "description": "How Yba Codes may be used, what the site guarantees and does not, and the independence disclosure.",
+  "h1": "Terms of Use",
+  "heroText": "Using this site means accepting these terms. They are short, because the site gives information and takes nothing else.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "acceptable-use",
+      "title": "Acceptable use",
+      "body": "Read, copy and share the codes freely. Do not misuse the contact form with spam, abuse, or automated bulk submissions; the site may stop answering or serving a visitor who does. The site never asks for account credentials, and sending them is at your own risk."
+    },
+    {
+      "id": "warranty-and-liability",
+      "title": "Warranty and liability",
+      "body": "The code list is checked and dated, but it can be out of date by the time you read it, and codes can expire at any moment without notice. The site is provided as is, with no guarantee of accuracy or of a redeemed reward, and it accepts no liability for anything lost in game."
+    },
+    {
+      "id": "non-affiliation",
+      "title": "Independence",
+      "body": "Yba Codes is an unofficial fan reference run independently by its owner. It is not affiliated with, sponsored by or endorsed by the developers of Your Bizarre Adventure or Roblox, and no code here is a code redemption service — the site lists codes for you to redeem inside the game yourself."
+    },
+    {
+      "id": "changes-and-contact",
+      "title": "Changes and contact",
+      "body": "These terms can be updated as the site changes; the current version always lives on this page. Questions about them go through [the contact form](/contact/), and [the privacy policy](/privacy/) governs anything you send."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Terms of Use — Yba Codes",
+    "author": {
+      "@type": "Organization",
+      "name": "Yba Codes"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Yba Codes"
+    }
+  }
+}

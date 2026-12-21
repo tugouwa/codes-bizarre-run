@@ -1,0 +1,343 @@
+{
+  "title": "Yba Codes: Working Your Bizarre Adventure Codes (December 2026)",
+  "description": "Every working YBA code with its reward and the date it was last checked, plus how to redeem codes in Your Bizarre Adventure and which promo codes have expired.",
+  "h1": "Working YBA Codes, Checked and Dated",
+  "heroText": "This page is the promo code list for Your Bizarre Adventure, checked on 21 December 2026. Copy a working code, redeem it in game, and get the reward — usually a Rokakaka (players call it roka), a Lucky Arrow, candy or an EXP boost. [Found a code that no longer works? Report an expired code](/contact/) so the next player skips it.",
+  "ctas": [
+    {
+      "label": "Show me the working codes",
+      "href": "/#live-codes",
+      "primary": true
+    },
+    {
+      "label": "Report an expired code",
+      "href": "/contact/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "live-codes",
+      "title": "Live codes",
+      "body": "Two YBA codes are working as of 21 December 2026. Type them exactly as shown — codes are case sensitive and each one can be redeemed once per account.",
+      "table": {
+        "caption": "Working Your Bizarre Adventure codes (checked 21 December 2026)",
+        "columns": [
+          "Code",
+          "Reward",
+          "Status",
+          "Last checked"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "7YEARS",
+              "2x EXP boost + Lucky Arrow",
+              "",
+              ""
+            ],
+            "status": "working",
+            "recordKey": "code-7YEARS",
+            "evidenceRefs": [
+              "ev_024"
+            ],
+            "observedAt": "2026-12-21",
+            "sourceUrl": "https://beebom.com/roblox-yba-codes/"
+          },
+          {
+            "cells": [
+              "CANDY2026",
+              "25 Candy",
+              "",
+              ""
+            ],
+            "status": "working",
+            "recordKey": "code-CANDY2026",
+            "evidenceRefs": [
+              "ev_024"
+            ],
+            "observedAt": "2026-12-21",
+            "sourceUrl": "https://beebom.com/roblox-yba-codes/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-21"
+      },
+      "image": {
+        "src": "/images/slots/home-hero.jpg",
+        "alt": "A young player holding a handheld device and playing Roblox",
+        "credit": "BobMart / Wikimedia Commons / CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boy_Playing_Roblox.jpg"
+      }
+    },
+    {
+      "id": "how-to-redeem",
+      "title": "How to redeem a code",
+      "body": "Code redemption takes about ten seconds once you know where the box hides. Follow these steps with the game open.",
+      "steps": [
+        {
+          "title": "Open Your Bizarre Adventure",
+          "body": "Launch YBA from Roblox and wait until you spawn. Codes cannot be redeemed from the main menu."
+        },
+        {
+          "title": "Open the menu",
+          "body": "Tap the three lines in the bottom-right corner of the screen. On PC, the same icon sits in the bottom right."
+        },
+        {
+          "title": "Go to Settings",
+          "body": "In the menu, open Settings. The code redemption box is there, at the bottom of the panel."
+        },
+        {
+          "title": "Enter the code and press REDEEM CODE",
+          "body": "Type a code exactly as written, capital letters included, then press REDEEM CODE. A working code says redeemed and drops its reward in your inventory; a used or wrong code is refused."
+        }
+      ]
+    },
+    {
+      "id": "expired-codes",
+      "title": "Expired codes",
+      "body": "These codes worked at some point and no longer redeem. They stay listed so you can tell a dead code from a typo — if your code appears here, it is the code, not you.",
+      "table": {
+        "caption": "Expired YBA codes (last checked 21 December 2026)",
+        "columns": [
+          "Code",
+          "Last reward",
+          "Status"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "GULLIBLE",
+              "1 Lucky Arrow",
+              ""
+            ],
+            "status": "expired",
+            "recordKey": "code-GULLIBLE",
+            "evidenceRefs": [
+              "ev_024"
+            ],
+            "observedAt": "2026-12-21",
+            "sourceUrl": "https://beebom.com/roblox-yba-codes/"
+          },
+          {
+            "cells": [
+              "6YEARS",
+              "Anniversary reward",
+              ""
+            ],
+            "status": "expired",
+            "recordKey": "code-6YEARS",
+            "evidenceRefs": [
+              "ev_024"
+            ],
+            "observedAt": "2026-12-21",
+            "sourceUrl": "https://beebom.com/roblox-yba-codes/"
+          },
+          {
+            "cells": [
+              "CHRISTMAS2025",
+              "Holiday reward",
+              ""
+            ],
+            "status": "expired",
+            "recordKey": "code-CHRISTMAS2025",
+            "evidenceRefs": [
+              "ev_024"
+            ],
+            "observedAt": "2026-12-21",
+            "sourceUrl": "https://beebom.com/roblox-yba-codes/"
+          },
+          {
+            "cells": [
+              "HALLOWEEN2026",
+              "25 Candy",
+              ""
+            ],
+            "status": "expired",
+            "recordKey": "code-HALLOWEEN2026",
+            "evidenceRefs": [
+              "ev_024"
+            ],
+            "observedAt": "2026-12-21",
+            "sourceUrl": "https://beebom.com/roblox-yba-codes/"
+          },
+          {
+            "cells": [
+              "5YEARS",
+              "Anniversary reward",
+              ""
+            ],
+            "status": "expired",
+            "recordKey": "code-5YEARS",
+            "evidenceRefs": [
+              "ev_024"
+            ],
+            "observedAt": "2026-12-21",
+            "sourceUrl": "https://beebom.com/roblox-yba-codes/"
+          },
+          {
+            "cells": [
+              "ybanu",
+              "Reward item",
+              ""
+            ],
+            "status": "expired",
+            "recordKey": "code-ybanu",
+            "evidenceRefs": [
+              "ev_024"
+            ],
+            "observedAt": "2026-12-21",
+            "sourceUrl": "https://beebom.com/roblox-yba-codes/"
+          },
+          {
+            "cells": [
+              "HUGE",
+              "Reward item",
+              ""
+            ],
+            "status": "expired",
+            "recordKey": "code-HUGE",
+            "evidenceRefs": [
+              "ev_024"
+            ],
+            "observedAt": "2026-12-21",
+            "sourceUrl": "https://beebom.com/roblox-yba-codes/"
+          },
+          {
+            "cells": [
+              "4YEARS",
+              "Anniversary reward",
+              ""
+            ],
+            "status": "expired",
+            "recordKey": "code-4YEARS",
+            "evidenceRefs": [
+              "ev_024"
+            ],
+            "observedAt": "2026-12-21",
+            "sourceUrl": "https://beebom.com/roblox-yba-codes/"
+          },
+          {
+            "cells": [
+              "YBARELEASE",
+              "Launch reward",
+              ""
+            ],
+            "status": "expired",
+            "recordKey": "code-YBARELEASE",
+            "evidenceRefs": [
+              "ev_024"
+            ],
+            "observedAt": "2026-12-21",
+            "sourceUrl": "https://beebom.com/roblox-yba-codes/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-21"
+      }
+    },
+    {
+      "id": "new-code",
+      "title": "Where new codes come from",
+      "body": "Codes are announced by the game's developers — most often on the official Your Bizarre Adventure Discord and X account — as milestone, update and seasonal rewards. Anniversary codes like 7YEARS are the pattern: every big birthday brings a new code. When one lands, it goes on this list with the date it was checked."
+    },
+    {
+      "id": "faq",
+      "title": "Questions players ask",
+      "body": "Quick answers to what players ask before redeeming."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What rewards do YBA codes give?",
+      "answer": "Reward items: Rokakaka fruit (roka) used to obtain or reroll a stand, arrows including the Lucky Arrow, candy for the Halloween shop, and EXP boosts like 2x EXP from 7YEARS. One code usually carries one or two of these, listed beside each code above."
+    },
+    {
+      "question": "Why does a code say expired when I just typed it?",
+      "answer": "Codes in Your Bizarre Adventure have no announced end date — the developers can retire one at any update. Check the expired codes list on this page: if your code is listed there, it is dead, not mistyped. A code you redeemed once on an account cannot be used again."
+    },
+    {
+      "question": "When was the code list last checked?",
+      "answer": "The date beside each table shows when it was last checked — 21 December 2026 for the tables on this page. New codes are added as they are announced, and dead ones move to the expired list with the date they were found dead."
+    },
+    {
+      "question": "Do I need a certain Prestige level to redeem a code?",
+      "answer": "A few codes are gated: they redeem only once your character reaches a set Prestige level, so a valid code can still be refused on a fresh account. Prestige is earned by levelling to 75 and resetting, so most rewards stay out of reach until you have played a while."
+    },
+    {
+      "question": "What is a stand arrow and where does it come from?",
+      "answer": "A stand arrow is the item that gives your character a stand, the fighting spirit Your Bizarre Adventure is built around. Codes hand out arrows, including Lucky Arrows which raise the chance of a rarer stand, so redeeming a code is the cheapest way to try for one."
+    },
+    {
+      "question": "Is this site affiliated with the game or Roblox?",
+      "answer": "No. Yba Codes is an independent fan reference run by its owner, with no affiliation, sponsorship or endorsement from the developers of Your Bizarre Adventure or Roblox. Every code listed here points to the source it was checked against, with the date it was read."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "Yba Codes",
+        "url": "https://site.example/",
+        "description": "Working Your Bizarre Adventure codes, checked and dated."
+      },
+      {
+        "@type": "Organization",
+        "name": "Yba Codes",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What rewards do YBA codes give?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Reward items: Rokakaka fruit (roka) used to obtain or reroll a stand, arrows including the Lucky Arrow, candy for the Halloween shop, and EXP boosts like 2x EXP from 7YEARS. One code usually carries one or two of these, listed beside each code above."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does a code say expired when I just typed it?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Codes in Your Bizarre Adventure have no announced end date — the developers can retire one at any update. Check the expired codes list on this page: if your code is listed there, it is dead, not mistyped. A code you redeemed once on an account cannot be used again."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "When was the code list last checked?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The date beside each table shows when it was last checked — 21 December 2026 for the tables on this page. New codes are added as they are announced, and dead ones move to the expired list with the date they were found dead."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need a certain Prestige level to redeem a code?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A few codes are gated: they redeem only once your character reaches a set Prestige level, so a valid code can still be refused on a fresh account. Prestige is earned by levelling to 75 and resetting, so most rewards stay out of reach until you have played a while."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is a stand arrow and where does it come from?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A stand arrow is the item that gives your character a stand, the fighting spirit Your Bizarre Adventure is built around. Codes hand out arrows, including Lucky Arrows which raise the chance of a rarer stand, so redeeming a code is the cheapest way to try for one."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is this site affiliated with the game or Roblox?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Yba Codes is an independent fan reference run by its owner, with no affiliation, sponsorship or endorsement from the developers of Your Bizarre Adventure or Roblox. Every code listed here points to the source it was checked against, with the date it was read."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

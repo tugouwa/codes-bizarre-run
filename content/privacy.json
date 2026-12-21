@@ -1,0 +1,42 @@
+{
+  "title": "Privacy Policy — Yba Codes",
+  "description": "What Yba Codes collects, what it keeps, and how to ask for a message to be deleted. No advertising or tracking cookies.",
+  "h1": "Privacy Policy",
+  "heroText": "This site is a codes reference, not an account service: it collects nothing beyond the message you choose to send through the contact form.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "data-collected",
+      "title": "What is collected",
+      "body": "Two things only: the content you type into the contact form, and the technical records the hosting platform keeps about visits, such as IP addresses in standard server logs. No account exists here, so nothing is tied to a player profile.",
+      "items": [
+        {
+          "title": "Your message",
+          "body": "Used only to act on what you asked — correcting a code, answering a question, or handling a privacy request. It is kept only as long as the request needs."
+        },
+        {
+          "title": "Visit logs",
+          "body": "Standard platform logs, used to keep the site working. This site sets no advertising or tracking cookies; the only consent needed is your own decision to press send."
+        }
+      ]
+    },
+    {
+      "id": "rights-and-requests",
+      "title": "Your rights",
+      "body": "You can ask what a message you sent contains, or have it deleted, through the same form on [the contact page](/contact/). The laws of your home country apply where they are stricter than this policy, and the use of this site is governed by [its terms](/terms/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Privacy Policy — Yba Codes",
+    "author": {
+      "@type": "Organization",
+      "name": "Yba Codes"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Yba Codes"
+    }
+  }
+}

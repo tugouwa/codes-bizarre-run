@@ -1,0 +1,69 @@
+{
+  "title": "Cookie Policy — Yba Codes",
+  "description": "How Yba Codes handles cookies and stored data: no accounts, no ad trackers, and what the contact form keeps. Read it alongside the privacy policy.",
+  "h1": "Cookie policy for Yba Codes",
+  "heroText": "Yba Codes is an independent fan reference for Your Bizarre Adventure, run by its owner. This page explains what data the site stores in your browser and on its server, and how to clear it. There is nothing to accept or decline here: the site sets no advertising or tracking cookies at all. The [working code list](/) is where the codes live; this page is about data.",
+  "ctas": [
+    {
+      "label": "Back to working YBA codes",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-the-site-stores",
+      "title": "What this site stores",
+      "body": "The site is a reading page: everything you use it for, from checking whether a code has expired to deciding which reward item to claim, happens as plain text on one page.",
+      "items": [
+        {
+          "title": "Plain links only",
+          "body": "Code entries such as a Lucky Arrow, a Roka or a stand arrow are listed as text you copy yourself. Tapping or copying a code sends nothing to Roblox from this site; the game itself checks the code when you redeem it in its own menu."
+        }
+      ]
+    },
+    {
+      "id": "contact-form",
+      "title": "Contact form data",
+      "body": "The one place you can give us data is the message form on the contact page, and the site's own backend keeps that message for the owner.",
+      "items": [
+        {
+          "title": "What a message includes",
+          "body": "What you type into the form: your message and, if you give one, a reply address. [Report an expired code](/contact/), a code that is not working, or a new code the list is missing, with the code text itself so it can be checked."
+        }
+      ]
+    },
+    {
+      "id": "external-sites",
+      "title": "Sites this one links to",
+      "body": "Internal links stay on Yba Codes; the pages about the game may point outward.",
+      "items": [
+        {
+          "title": "External pages follow their own rules",
+          "body": "Links to Roblox or to the community wiki take you to sites with their own cookie and privacy practices, described on their pages. What those sites do once you leave here is governed by their policies, not this one."
+        }
+      ]
+    },
+    {
+      "id": "clearing-data",
+      "title": "Controlling what your browser keeps",
+      "body": "Because the site sets no tracking cookies, there is nothing here to opt out of. Your browser's normal controls are the only ones that matter.",
+      "items": [
+        {
+          "title": "Questions about this policy",
+          "body": "If anything here is unclear, or you want a message you sent removed, write through the contact form and say which page and which message it is about. The [privacy policy](/privacy/) covers the personal-data side of the same questions."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Cookie Policy — Yba Codes",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Yba Codes"
+    },
+    "url": "https://site.example/cookies/"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Yba Codes",
+  "short_name": "Yba Codes",
+  "description": "Every active Your Bizarre Adventure code with its reward, source and last-checked date. Copy a working code in seconds and see which ones expired.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#0d1713",
+  "theme_color": "#0d1713",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

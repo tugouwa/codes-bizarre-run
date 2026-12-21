@@ -1,0 +1,851 @@
+{
+  "title": "YBA Codes — Working Your Bizarre Adventure Codes (Verified & Dated)",
+  "description": "Every active Your Bizarre Adventure code with its reward, source and last-checked date. Copy a working code in seconds and see which ones expired.",
+  "brandName": "Yba Codes",
+  "domain": "codes-bizarre-run.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "Yba Codes: Working Your Bizarre Adventure Codes (December 2026)",
+    "description": "Every working YBA code with its reward and the date it was last checked, plus how to redeem codes in Your Bizarre Adventure and which promo codes have expired.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "YBA Codes",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "5cc51a3046358a94c6ff726be557d8e135cbbfa251e364858190d07ac9cbe1af",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:865a1e1203916752a147ce17117a2c611938c48d9e552b477846698997b8adeb",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-21"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Contact Yba Codes — Report an Expired Code",
+    "description": "Tell Yba Codes a code no longer works, ask about the code list, or send a privacy request. Say what you entered and what happened.",
+    "index": true,
+    "canonical": "/contact/",
+    "navLabel": "Contact",
+    "role": "contact",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "f57e9fa95b3efd1612476669aa8974c78ec3187eb3784033ba374833bf4f5fc4",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:e46d34738af4b6d55226d5953216d7e76ed7593e61d24171229f9d47dccdebdc",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-21"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Privacy Policy — Yba Codes",
+    "description": "What Yba Codes collects, what it keeps, and how to ask for a message to be deleted. No advertising or tracking cookies.",
+    "index": true,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/privacy/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "db8480827be3f04090365b27991c475fca24ffbb86de2bd7244605726499dbfd",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:37477c9a561d517b113ce48f64d555358e7cf403fed28ac59011bd413e566175",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-21"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "Terms of Use — Yba Codes",
+    "description": "How Yba Codes may be used, what the site guarantees and does not, and the independence disclosure.",
+    "index": true,
+    "canonical": "/terms/",
+    "navLabel": "Terms of Use — Yba Codes",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/terms/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "dcd336d5035bf24469b31874727537e606b8cda1bc9f31859abe9cb4f3ba49c2",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:16be7b21ea337656d40f3945008ca5a56a029bbd3c1a52c0fcd409c24a2798d6",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-21"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "Cookie Policy — Yba Codes",
+    "description": "How Yba Codes handles cookies and stored data: no accounts, no ad trackers, and what the contact form keeps. Read it alongside the privacy policy.",
+    "index": false,
+    "canonical": "/cookies/",
+    "navLabel": "Cookie Policy — Yba Codes",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/cookies/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "69cec07b239515af55802e775368ab4dffd25526f12098b53a1df203df873584",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:08cb703aa0e68b8e9a71af44bb51b2dd23926e896c9320f4cc26e2d121982fd4",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-21"
+  }
+],
+  "nav": [
+  {
+    "label": "Codes",
+    "href": "/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#0d1713",
+  "surface": "#13211b",
+  "text": "#edf3ee",
+  "accent": "#f2b53a",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "layoutArchetype": "",
+  "navigationModel": "",
+  "heroComposition": "",
+  "radiusFamily": "",
+  "buttonGeometry": "",
+  "surfaceTreatment": "",
+  "backgroundTexture": "",
+  "dataDisplay": "",
+  "iconLanguage": "",
+  "sectionSequence": [
+    "codes-table",
+    "how-to-redeem-with-figure",
+    "expired-table",
+    "what-changed-banner",
+    "faq",
+    "closing-back-to-the-table"
+  ],
+  "density": "comfortable",
+  "motion": "subtle",
+  "motionMotifs": [
+    "",
+    "",
+    ""
+  ],
+  "typeScale": 1.35,
+  "headingWeight": 700,
+  "headingCase": "none",
+  "contentMeasure": 78,
+  "maxWidth": 1180,
+  "colors": {
+    "background": "#0d1713",
+    "surface": "#13211b",
+    "text": "#edf3ee",
+    "accent": "#f2b53a",
+    "secondary": "#58c48f",
+    "gradient": {
+      "angle": 195,
+      "from": "#282a18",
+      "to": "#52461f"
+    },
+    "font": "'Asap', sans-serif",
+    "headingFont": "'Saira', sans-serif"
+  },
+  "variantDefaults": {
+    "hero": ""
+  },
+  "aestheticDirection": "",
+  "customDialect": {
+    "space": {
+      "related": 1,
+      "group": 1.15,
+      "section": 1.2
+    },
+    "headingTracking": "-0.01em",
+    "displayFloorBoost": 1.05,
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 0.9,
+      "distance": 0.8,
+      "ease": "cubic-bezier(0.3,0,0.2,1)"
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "Checked today, or it says so.",
+    "lede": "Every active Your Bizarre Adventure code with its reward, source and last-checked date."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "hero",
+        "variant": "one compact h1 line naming the codes table; nothing else abo",
+        "source": "live-codes",
+        "emphasis": "lead"
+      },
+      {
+        "type": "tool",
+        "variant": "the codes ledger: full-width table, one gold verified stamp",
+        "source": "live-codes",
+        "capability": "codes-table",
+        "motion": "a copied row flashes its seal gold for 400ms then settles; r"
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 7,
+            "children": [
+              {
+                "type": "steps",
+                "variant": "four numbered steps using the game's own UI labels, the Pres",
+                "source": "how-to-redeem"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "span": 5,
+            "children": [
+              {
+                "type": "media",
+                "variant": "attributed figure of a player redeeming a code on a phone, d",
+                "source": "how-to-redeem"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "variant": "true expired table: code, reward it used to give, when it ex",
+        "source": "expired-codes",
+        "motion": "none"
+      },
+      {
+        "type": "statusStrip",
+        "variant": "one-line what-changed banner with the checked-today timestam",
+        "source": "new-code",
+        "emphasis": "lead"
+      },
+      {
+        "type": "faq",
+        "variant": "collapsed questions, first one open; the official Discord an",
+        "source": "faq"
+      },
+      {
+        "type": "actions",
+        "variant": "closing band: one link whose words are the tool's own verb,",
+        "source": "faq",
+        "motion": "none"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "one h1 line naming the contact page",
+          "source": "report-a-code",
+          "emphasis": "lead"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/privacy/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "prose",
+          "source": "data-collected",
+          "emphasis": "lead"
+        },
+        {
+          "type": "prose",
+          "source": "rights-and-requests"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/terms/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "prose",
+          "source": "acceptable-use",
+          "emphasis": "lead"
+        },
+        {
+          "type": "prose",
+          "source": "warranty-and-liability"
+        },
+        {
+          "type": "prose",
+          "source": "non-affiliation"
+        },
+        {
+          "type": "prose",
+          "source": "changes-and-contact"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/cookies/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "prose",
+          "source": "what-the-site-stores",
+          "emphasis": "lead"
+        },
+        {
+          "type": "prose",
+          "source": "contact-form"
+        },
+        {
+          "type": "prose",
+          "source": "external-sites"
+        },
+        {
+          "type": "prose",
+          "source": "clearing-data"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "one compact h1 line naming the codes table; nothing else abo",
+          "source": "live-codes",
+          "emphasis": "lead"
+        },
+        {
+          "type": "tool",
+          "variant": "the codes ledger: full-width table, one gold verified stamp",
+          "source": "live-codes",
+          "capability": "codes-table",
+          "motion": "a copied row flashes its seal gold for 400ms then settles; r"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "steps",
+                  "variant": "four numbered steps using the game's own UI labels, the Pres",
+                  "source": "how-to-redeem"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "media",
+                  "variant": "attributed figure of a player redeeming a code on a phone, d",
+                  "source": "how-to-redeem"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "variant": "true expired table: code, reward it used to give, when it ex",
+          "source": "expired-codes",
+          "motion": "none"
+        },
+        {
+          "type": "statusStrip",
+          "variant": "one-line what-changed banner with the checked-today timestam",
+          "source": "new-code",
+          "emphasis": "lead"
+        },
+        {
+          "type": "faq",
+          "variant": "collapsed questions, first one open; the official Discord an",
+          "source": "faq"
+        },
+        {
+          "type": "actions",
+          "variant": "closing band: one link whose words are the tool's own verb,",
+          "source": "faq",
+          "motion": "none"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [
+  {
+    "id": "codes-table",
+    "title": "Working codes finder",
+    "summary": "Search and filter the site's own verified YBA codes dataset in the visitor's browser; each row carries copy and a dead-report control",
+    "operation": "dataset-query",
+    "params": {
+      "source": "live-codes",
+      "pageSize": 25,
+      "searchColumns": [
+        "0",
+        "1"
+      ],
+      "statusFilter": true
+    },
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "Everything runs in the visitor's browser over rows already on the page; nothing is uploaded",
+    "inputs": [
+      {
+        "id": "query",
+        "kind": "text",
+        "label": "Search a code or reward"
+      }
+    ],
+    "outputs": [
+      {
+        "kind": "table",
+        "label": "Matching codes"
+      }
+    ],
+    "states": {
+      "idle": "Full table of every code with its status",
+      "working": "Not needed; filtering is instant",
+      "success": "Filtered rows shown with per-row copy and report controls",
+      "error": "Message naming the problem, table stays usable",
+      "empty": "Honest empty state: no code matches the search, with the last-checked date shown"
+    },
+    "validation": [
+      {
+        "id": "query-length",
+        "rule": "query under 60 characters",
+        "message": "Keep the search short — a code or a reward word"
+      }
+    ],
+    "limits": {
+      "maxInputBytes": 1024,
+      "notes": "Client-side over the page's own published rows only"
+    },
+    "telemetry": [
+      "task-start",
+      "task-complete",
+      "code-reported"
+    ]
+  }
+],
+  "toolSpecs": [],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":["dataset-query"],"requiresAuth":false,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": null,
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "846972f7265b232120e745275bc74739cc77d81ea181b3267d6358f34561e85e",
+  "assetPlan": [
+  {
+    "path": "/images/slots/home-hero.jpg",
+    "subject": "A player mid-session holding a phone, thumb about to tap, in a dark room lit by the screen",
+    "purpose": "",
+    "alt": "A player holds a phone in a dark room, thumb over the screen, about to tap",
+    "source": "https://images.pexels.com/photos/4526474/pexels-photo-4526474.jpeg",
+    "sourcePage": "https://www.pexels.com/photo/crop-person-playing-video-game-on-smartphone-4526474/",
+    "license": "public-web-editorial-use",
+    "attribution": "Pexels photo 4526474 (cottonbro studio), free Pexels license; credited on the figure",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/",
+    "sectionId": "how-to-redeem",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": "Duotone-tinted into the site's palette (deep green-black ground, gold highlights), set at the side column's width beside the redeem steps, with a small credit c",
+    "shape": "a rounded rectangle with one corner clipped at 24px, echoing the stamp shape",
+    "caption": "One hand, one phone, one code to paste — the moment the steps below walk through."
+  },
+  {
+    "path": "/images/home-hero.png",
+    "subject": "hero figure depicting the product's core outcome",
+    "purpose": "",
+    "alt": "illustration of the product's core outcome",
+    "source": "https://images.pexels.com/photos/20209013/pexels-photo-20209013.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/photo-of-a-sculpture-20209013/",
+    "license": "pexels-license",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "hero-subject",
+    "route": "/",
+    "sectionId": null,
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/code-7years.svg",
+    "subject": "7YEARS",
+    "purpose": "",
+    "alt": "7YEARS",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "code-7YEARS",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/code-candy2026.svg",
+    "subject": "CANDY2026",
+    "purpose": "",
+    "alt": "CANDY2026",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "code-CANDY2026",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/code-gullible.svg",
+    "subject": "GULLIBLE",
+    "purpose": "",
+    "alt": "GULLIBLE",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "code-GULLIBLE",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/code-6years.svg",
+    "subject": "6YEARS",
+    "purpose": "",
+    "alt": "6YEARS",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "code-6YEARS",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/code-christmas2025.svg",
+    "subject": "CHRISTMAS2025",
+    "purpose": "",
+    "alt": "CHRISTMAS2025",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "code-CHRISTMAS2025",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/code-halloween2026.svg",
+    "subject": "HALLOWEEN2026",
+    "purpose": "",
+    "alt": "HALLOWEEN2026",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "code-HALLOWEEN2026",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/code-5years.svg",
+    "subject": "5YEARS",
+    "purpose": "",
+    "alt": "5YEARS",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "code-5YEARS",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/code-ybanu.svg",
+    "subject": "ybanu",
+    "purpose": "",
+    "alt": "ybanu",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "code-ybanu",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/code-huge.svg",
+    "subject": "HUGE",
+    "purpose": "",
+    "alt": "HUGE",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "code-HUGE",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/code-4years.svg",
+    "subject": "4YEARS",
+    "purpose": "",
+    "alt": "4YEARS",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "code-4YEARS",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/code-ybarelease.svg",
+    "subject": "YBARELEASE",
+    "purpose": "",
+    "alt": "YBARELEASE",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "code-YBARELEASE",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#0d1713;--surface:#13211b;--surface-alt:#1e3428;--text:#edf3ee;--text-dim:#a8b8ad;--accent:#f2b53a;--on-accent:#201403;--valid:#58c48f;--line:#24352c;--control-edge:#52705f;--radius:12px;--radius-sm:8px;--heading-font:'Saira',sans-serif;--body-font:'Asap',sans-serif}body{background:var(--background);color:var(--text);font-family:var(--body-font);font-size:16px;line-height:1.55}h1,h2,h3{font-family:var(--heading-font);letter-spacing:-0.01em}\n \ninput[type=\"search\"]{background:var(--background);color:var(--text);border:1px solid var(--control-edge);border-radius:var(--radius-sm);padding:12px 14px;font:inherit}input[type=\"search\"]:hover{border-color:var(--accent)}input[type=\"search\"]:focus-visible{outline:2px solid var(--accent);outline-offset:1px}\n.ss-primary,.btn-primary{background:var(--accent);color:var(--on-accent);border:0;border-radius:var(--radius-sm);padding:14px 28px;font-weight:700;min-height:48px}.btn-primary:hover{background:#f7c655}.btn-primary:active{background:#c99526;transform:translateY(1px)}.btn-primary:focus-visible{outline:2px solid var(--text);outline-offset:3px}\n.copy-btn{background:var(--surface-alt);color:var(--text);border:1px solid var(--control-edge);border-radius:var(--radius-sm);padding:9px 18px;font-weight:700;min-height:44px;cursor:pointer}.copy-btn:hover{border-color:var(--accent);color:var(--accent)}.copy-btn:active{background:#0b3b28;color:#b8f0d2;transform:translateY(1px)}.copy-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.copy-btn.copied{background:var(--valid);border-color:var(--valid);color:#08130d}\n.seal{display:inline-flex;align-items:center;gap:6px;background:var(--accent);color:var(--on-accent);border-radius:999px;padding:4px 10px;font-size:13px;font-weight:700}\n \n.ss-tool{background:var(--surface);border-radius:var(--radius);padding:18px}\n.steps li::before{background:var(--surface-alt);border-radius:50%;color:var(--accent)}\n.key{font-family:ui-monospace,Menlo,Consolas,monospace;background:var(--surface-alt);border-radius:5px;padding:1px 6px;font-size:13px}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "codes-table"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Asap:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Saira:wght@400;700&display=swap"],
+  "ogImage": "/images/home-hero.png",
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "Codes",
+    "links": [
+      {
+        "label": "Working codes",
+        "href": "/"
+      }
+    ]
+  },
+  {
+    "title": "Site",
+    "links": [
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      }
+    ]
+  },
+  {
+    "title": "Trust",
+    "links": [
+      {
+        "label": "Privacy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms",
+        "href": "/terms/"
+      },
+      {
+        "label": "Cookies",
+        "href": "/cookies/"
+      }
+    ]
+  }
+],
+  "footerNote": "Yba Codes is an independent fan reference run by its owner, with no affiliation, sponsorship or endorsement from the developers of Your Bizarre Adventure or Roblox. Codes can expire at any time — the date on each row is the day we last verified it."
+}

@@ -1,0 +1,49 @@
+{
+  "title": "Contact Yba Codes — Report an Expired Code",
+  "description": "Tell Yba Codes a code no longer works, ask about the code list, or send a privacy request. Say what you entered and what happened.",
+  "h1": "Contact Yba Codes",
+  "heroText": "Write through the form below. A wrong or dead code is the most useful thing you can send — include the code you typed and what the game said back.",
+  "ctas": [
+    {
+      "label": "Back to the working codes",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "report-a-code",
+      "title": "Report an expired code",
+      "body": "If a code on the list refuses to redeem, the form is the fastest way to get it moved off the working list. Say which code you entered, what the game answered, and the day you tried it.",
+      "items": [
+        {
+          "title": "What happens next",
+          "body": "The report is checked against the sources the list is built from, then the row moves to the expired codes with the date. Answers to a corrected row are not sent individually."
+        }
+      ]
+    },
+    {
+      "id": "other-messages",
+      "title": "Other messages",
+      "body": "Correction requests, questions about how the list is checked, and privacy requests such as deleting a message you sent all come through the same form. Read [the privacy policy](/privacy/) for what the site keeps and [the terms](/terms/) for how the site may be used before writing about either."
+    },
+    {
+      "id": "cannot-help-with",
+      "title": "What this site cannot help with",
+      "body": "This is a fan reference, not a support channel for the game. Account bans, lost items, in-game purchases and Roblox account problems belong to Roblox support and the game's own Discord; the site cannot restore anything on an account, and never asks for account credentials — do not send them."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Contact Yba Codes",
+    "author": {
+      "@type": "Organization",
+      "name": "Yba Codes"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Yba Codes"
+    }
+  }
+}
