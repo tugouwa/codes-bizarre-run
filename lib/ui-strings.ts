@@ -26,6 +26,7 @@ export const uiStrings = {
   emptyBody:
     "The search looks at code names and rewards. Check the spelling — codes are case sensitive — or clear it to see the whole list.",
   clearSearch: "Clear search",
+  moreOptions: "More options",
   srcLinkLabel: "Source: {source}",
   expiredFound: "Found expired",
   sortHint: "Sort the expired codes by {column}",

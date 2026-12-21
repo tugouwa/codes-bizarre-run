@@ -187,20 +187,6 @@ export default function CodesTable({ columns, title, hint, caption, rows, dateTe
                   <td data-label={columns[3]}>
                     <div className="checked-cell">
                       <span className="date">{dateText}</span>
-                      {row.sourceUrl ? (
-                        <a
-                          className="src-link"
-                          href={row.sourceUrl}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          aria-label={fmt(strings.srcLinkLabel, { source: sourceLabel(row.sourceUrl) })}
-                        >
-                          {sourceLabel(row.sourceUrl)}{" "}
-<svg className="ext-arrow" viewBox="0 0 10 10" width="9" height="9" aria-hidden="true" focusable="false">
-  <path d="M2.2 7.8 7.8 2.2M7.8 2.2H3.6M7.8 2.2V6.4" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
-</svg>
-                        </a>
-                      ) : null}
                     </div>
                   </td>
                   <td className="actions" data-label={strings.colActions}>
@@ -236,6 +222,31 @@ export default function CodesTable({ columns, title, hint, caption, rows, dateTe
         <p className={notice.tone === "ok" ? "tool-note ok" : "tool-note error"} role="status">
           {notice.text}
         </p>
+      ) : null}
+      {rows.some((row) => row.sourceUrl) ? (
+        <details className="codes-more">
+          <summary>{strings.moreOptions}</summary>
+          <ul>
+            {rows.map((row) =>
+              row.sourceUrl ? (
+                <li key={row.code}>
+                  <code>{row.code}</code>
+                  <a
+                    href={row.sourceUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={fmt(strings.srcLinkLabel, { source: sourceLabel(row.sourceUrl) })}
+                  >
+                    {sourceLabel(row.sourceUrl)}
+                    <svg className="ext-arrow" viewBox="0 0 10 10" width="9" height="9" aria-hidden="true" focusable="false">
+                      <path d="M2.2 7.8 7.8 2.2M7.8 2.2H3.6M7.8 2.2V6.4" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
+                    </svg>
+                  </a>
+                </li>
+              ) : null,
+            )}
+          </ul>
+        </details>
       ) : null}
       {hint ? <p className="tool-hint">{hint}</p> : null}
     </div>

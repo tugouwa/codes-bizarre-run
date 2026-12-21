@@ -177,7 +177,7 @@ export default function HomePage({ route, content, config }: PageProps) {
                   ) : null}
                   <div className="faq-list">
                     {content.faq.map((entry) => (
-                      <details key={entry.question}>
+                      <details key={entry.question} className="faq-item">
                         <summary>{entry.question}</summary>
                         <p>
                           <Md text={entry.answer} />
