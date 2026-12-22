@@ -883,7 +883,9 @@
     }
   ],
   "footerNote": "Yba Codes is an independent fan reference run by its owner, with no affiliation, sponsorship or endorsement from the developers of Your Bizarre Adventure or Roblox. Codes can expire at any time — the date on each row is the day we last verified it.",
+  "attribution": false,
   "analyticsTags": {
     "ga4": "G-G4MHCM3VZB"
-  }
+  },
+  "googleSiteVerification": "3QOpPrnMvpP9MR_fAyKUcLRMiTsEQDzIcUPQnLkblw0"
 }
