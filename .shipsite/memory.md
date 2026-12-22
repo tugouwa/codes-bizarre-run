@@ -8,7 +8,7 @@ One line per entry: `- date · what — why: reason (from where)`.
 An owner decision that relays your words reads `- date · intent — owner's words: "…" — examples, not rules: … — why: …`: your words kept verbatim, the intent in one sentence, and what you named only as an example.
 
 ## Owner decisions
-_(none yet)_
+- 2026-12-22 · 自 2026-12-22 起（owner 口述）：14:00–18:00（北京时间）不做站点工作、暂停自动发布，18:00 后恢复；此规则是否每天适用需再向 owner 确认。 — owner's words: "下午两点到六点不要工作。 晚上六点以后你再开始工作" — why: Owner 在 2026-12-22 09:58 提出工作时段限制，当时有新增页面任务排队；当天已安排 14:00 暂停、18:00 恢复。 (from dijiang:turn_04f46d310a88460bbe9a)
 
 ## Never do
 _(none yet)_

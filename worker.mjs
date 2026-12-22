@@ -197,8 +197,10 @@ async function retainedStyle(request, response, env, ctx) {
 }
 
 // POST /api/_site/contact — the contact form's endpoint (backend contract).
-// Messages land in D1 as the owner's queue; the rate limit is 5 messages per
-// hour per IP, counted over this table itself so no counter state is kept.
+// Messages land in D1 as the owner's queue — one row per message, shaped
+// (id "msg_" + 16 hex, path, payload JSON, created_at) with the sender
+// fields inside payload; the rate limit is 5 messages per hour per IP,
+// counted over this table itself so no counter state is kept.
 // Any other method redirects to the contact page, never raw JSON.
 async function handleContact(request, env) {
   if (request.method !== "POST") {
@@ -227,16 +229,25 @@ async function handleContact(request, env) {
   const ipHash = await sha256Hex(`${ip}:yba-codes-contact`);
   const windowStart = new Date(Date.now() - 60 * 60 * 1000).toISOString();
   const recent = await env.DB
-    .prepare("SELECT COUNT(*) AS n FROM shipsite_contact_messages WHERE ip_hash = ?1 AND created_at >= ?2")
+    .prepare(
+      "SELECT COUNT(*) AS n FROM shipsite_contact_messages WHERE json_extract(payload, '$.ip_hash') = ?1 AND created_at >= ?2",
+    )
     .bind(ipHash, windowStart)
     .first();
   if ((recent?.n ?? 0) >= 5) return json(429, { ok: false, error: "rate_limited" });
-  const id = `cm_${crypto.randomUUID()}`;
+  const bytes = crypto.getRandomValues(new Uint8Array(8));
+  const id = `msg_${[...bytes].map((b) => b.toString(16).padStart(2, "0")).join("")}`;
+  const path = new URL(request.url).pathname;
+  const payload = JSON.stringify({
+    name: name || null,
+    email: email || null,
+    message,
+    ...(context ? { context } : {}),
+    ip_hash: ipHash,
+  });
   await env.DB
-    .prepare(
-      "INSERT INTO shipsite_contact_messages (id, name, email, message, context, ip_hash, created_at) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7)",
-    )
-    .bind(id, name || null, email || null, message, context || null, ipHash, new Date().toISOString())
+    .prepare("INSERT INTO shipsite_contact_messages (id, path, payload, created_at) VALUES (?1, ?2, ?3, ?4)")
+    .bind(id, path, payload, new Date().toISOString())
     .run();
   return json(200, { ok: true, id });
 }

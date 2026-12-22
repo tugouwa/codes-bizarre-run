@@ -83,6 +83,13 @@ export default function HomePage({ route, content, config }: PageProps) {
   const liveTable = liveSection?.table;
   const liveRows = liveTable ? toToolRows(liveTable) : [];
   const checkedText = formatDate(liveTable?.lastCheckedAt);
+  // The strategy commits to showing the last-updated marker on the homepage:
+  // the stamp row renders the check date as a visible <time dateTime> element
+  // (the JSON-LD dateModified alone was not a rendered marker).
+  const stampParts =
+    liveTable && checkedText
+      ? fmt(strings.stamp, { date: checkedText, count: liveRows.length }).split(checkedText)
+      : null;
   const figure = content.sections.find((section) => section.image)?.image;
 
   return (
@@ -93,12 +100,14 @@ export default function HomePage({ route, content, config }: PageProps) {
           <div className="wrap">
             <div className="ss-hero-head">
               <h1>{content.h1}</h1>
-              {liveTable ? (
-                <p className="seal ss-stamp-row">
-                  <CheckSeal />
-                  {fmt(strings.stamp, { date: checkedText, count: liveRows.length })}
-                </p>
-              ) : null}
+              {stampParts ? (
+                  <p className="seal ss-stamp-row">
+                    <CheckSeal />
+                    {stampParts[0]}
+                    <time dateTime={liveTable?.lastCheckedAt}>{checkedText}</time>
+                    {stampParts[1]}
+                  </p>
+                ) : null}
             </div>
             {liveSection && liveTable ? (
               <CodesTable
