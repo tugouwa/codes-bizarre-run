@@ -295,7 +295,7 @@ th[aria-sort] .sort-btn, th[aria-sort] > span { color: var(--accent); }
 /* inner pages */
 .page-head { padding: 36px 0 0; }
 .page-head h1 { font-size: clamp(30px, 4vw, 42px); font-weight: 800; max-width: 800px; margin-bottom: 10px; }
-.page-lede { color: var(--text-dim); font-size: 17px; max-width: 68ch; }
+.page-lede { color: var(--text-dim); font-size: 17px; max-width: 62ch; }
 .page-updated { color: var(--text-dim); font-size: 14px; margin-top: 8px; max-width: 66ch; }
 
 /* Inner pages: one centred reading column. The page head, the policy
@@ -305,7 +305,7 @@ th[aria-sort] .sort-btn, th[aria-sort] > span { color: var(--accent); }
 main:has(.prose) .closing-band .wrap { max-width: 760px; }
 .prose-sec { margin-top: 26px; }
 .prose-sec h2 { font-size: clamp(21px, 2.2vw, 25px); margin-bottom: 8px; }
-.prose-sec p { color: var(--text); font-size: 16px; max-width: 72ch; margin-bottom: 10px; }
+.prose-sec p { color: var(--text); font-size: 16px; max-width: 64ch; margin-bottom: 10px; }
 .prose-sec .item { margin-top: 18px; }
 .prose-sec .item h3 { font-size: 16.5px; margin-bottom: 4px; }
 .prose-sec .item p { color: var(--text-dim); margin-bottom: 8px; }
