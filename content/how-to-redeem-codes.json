@@ -39,6 +39,16 @@
       ]
     },
     {
+      "id": "catch-new-codes-first",
+      "title": "How to catch new YBA codes first",
+      "body": "New YBA codes do not arrive on a schedule. They are released around game updates, milestones and seasonal events, and the developers announce them first in the game's own community spaces — by the time a fan site lists one, it has often been live for a while. Once you know how to redeem codes in YBA, timing is what decides whether a code is still alive when you reach the Settings panel, so the fastest habit is not to chase announcements yourself but to keep [the homepage code list](/) open: it tracks each new code as it lands, and the status badge on every row tells you straight away whether it is still Active. When a fresh one appears, redeem it that same session rather than saving it for later."
+    },
+    {
+      "id": "lucky-arrow-codes",
+      "title": "Lucky arrow and special item codes",
+      "body": "Most codes hand out the everyday rewards — a standard arrow, a Rokakaka, a short EXP boost. YBA lucky arrow codes are the exception worth watching for: instead of an ordinary arrow, they give the Lucky Arrow, a rarer item whose stand roll has a far better chance of turning up something special. Because that reward is scarcer, lucky arrow codes tend to appear around bigger updates and events rather than routine patches, and they retire like any other code once the developers drop them. Before spending a trip into the Settings menu on one, check [the homepage list](/) — lucky arrow codes sit there alongside the ordinary ones, each with its own status badge, so an Active badge means the code is still worth typing and an Expired badge means it is already gone."
+    },
+    {
       "id": "code-rules",
       "title": "Two rules about the codes themselves",
       "body": "Two properties of YBA codes explain most failed redemptions, and both are worth knowing before you type anything."
