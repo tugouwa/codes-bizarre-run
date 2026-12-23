@@ -7,4 +7,4 @@ input[type="search"]{background:var(--background);color:var(--text);border:1px s
  
 .ss-tool{background:var(--surface);border-radius:var(--radius);padding:18px}
 .steps li::before{background:var(--surface-alt);border-radius:50%;color:var(--accent)}
-.key{font-family:ui-monospace,Menlo,Consolas,monospace;background:var(--surface-alt);border-radius:5px;padding:1px 6px;font-size:13px}
+.key{font-weight:600;background:var(--surface-alt);border-radius:5px;padding:1px 6px;font-size:13px}
