@@ -7,6 +7,14 @@ import { uiStringsFor } from "@/lib/ui-strings";
 
 type PageProps = { route: Route; content: PageContent; config: SiteConfig };
 
+const dateFormatter = new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "long", year: "numeric" });
+
+function formatDate(iso: string | undefined): string {
+  if (!iso) return "";
+  const date = new Date(`${iso}T00:00:00Z`);
+  return Number.isNaN(date.getTime()) ? iso : dateFormatter.format(date);
+}
+
 // The contact page's job: a genuine, working way to reach the owner — the
 // form lands first, right under the headline; the copy explains what to
 // send and what this fan reference cannot do.
@@ -23,6 +31,13 @@ export default function ContactPage({ route, content, config }: PageProps) {
             <p className="page-lede">
               <Md text={content.heroText} />
             </p>
+            {/* The freshness strategy commits to show_last_updated: a rendered
+                <time> marker, not a JSON-LD dateModified alone. */}
+            {content.lastUpdated ? (
+              <p className="page-updated">
+                Last updated <time dateTime={content.lastUpdated}>{formatDate(content.lastUpdated)}</time>
+              </p>
+            ) : null}
             <ContactForm strings={strings} />
           </div>
         </div>

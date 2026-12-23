@@ -41,7 +41,7 @@
     {
       "id": "catch-new-codes-first",
       "title": "How to catch new YBA codes first",
-      "body": "New YBA codes do not arrive on a schedule. They are released around game updates, milestones and seasonal events, and the developers announce them first in the game's own community spaces — by the time a fan site lists one, it has often been live for a while. Once you know how to redeem codes in YBA, timing is what decides whether a code is still alive when you reach the Settings panel, so the fastest habit is not to chase announcements yourself but to keep [the homepage code list](/) open: it tracks each new code as it lands, and the status badge on every row tells you straight away whether it is still Active. When a fresh one appears, redeem it that same session rather than saving it for later."
+      "body": "New YBA codes do not arrive on a schedule. They are released around game updates, milestones and seasonal events, and the developers announce them first in [the game's own Discord server](https://discord.com/invite/yba) — by the time a fan site lists one, it has often been live for a while. Once you know how to redeem codes in YBA, timing is what decides whether a code is still alive when you reach the Settings panel, so the fastest habit is not to chase announcements yourself but to keep [the homepage code list](/) open: it tracks each new code as it lands, and the status badge on every row tells you straight away whether it is still Active. When a fresh one appears, redeem it that same session rather than saving it for later."
     },
     {
       "id": "lucky-arrow-codes",
@@ -66,7 +66,7 @@
     {
       "id": "finding-the-menu",
       "title": "Where the code box lives, in seconds",
-      "body": "Players most often go looking for the redemption box mid-game, so here is the location without the walkthrough. On both mobile and PC, the three-line menu icon sits in the bottom-right corner of the screen while you are in the world. Tap it, open Settings, and the code box is at the bottom of that panel. The corner position never moves, so once you have found it once, finding it again takes seconds."
+      "body": "Players most often go looking for the redemption box mid-game, so here is the location without the walkthrough. On both mobile and PC, the three-line menu icon sits in the bottom-right corner of the screen while you are in the world. Tap it, open Settings, and the code box is at the bottom of that panel. The corner position never moves, so once you have found it once, finding it again takes seconds. That consistency is the quiet payoff of how to redeem codes in YBA: the box has stayed in that same corner and panel for years, so the habit you build now carries over to every future code drop."
     },
     {
       "id": "troubleshooting",
@@ -79,7 +79,7 @@
         },
         {
           "title": "'Expired' or 'code has expired'",
-          "body": "This message means the developers have retired the code. Retirements are not scheduled: a code can be dropped at any update, with no announced end date in advance, so a code that worked last week can legitimately fail today. Before spending more attempts on it, check [the expired codes list on the homepage](/) — if the code appears there with an Expired badge, the message confirmed what the list already showed, and the fix is simply to pick a code still marked Active."
+          "body": "This message means the developers have retired the code. Retirements are not scheduled: a code can be dropped at any update, with no announced end date in advance, so a code that worked last week can legitimately fail today. The developers announce retirements first on [their X feed](https://x.com/KeeUzu), so that is where the official answer on a dropped code shows up. Before spending more attempts on it, check [the expired codes list on the homepage](/) — if the code appears there with an Expired badge, the message confirmed what the list already showed, and the fix is simply to pick a code still marked Active."
         },
         {
           "title": "'Already used'",
