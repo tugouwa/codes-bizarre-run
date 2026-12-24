@@ -41,17 +41,45 @@
     {
       "id": "catch-new-codes-first",
       "title": "How to catch new YBA codes first",
-      "body": "New YBA codes do not arrive on a schedule. They are released around game updates, milestones and seasonal events, and the developers announce them first in [the game's own Discord server](https://discord.com/invite/yba) — by the time a fan site lists one, it has often been live for a while. Once you know how to redeem codes in YBA, timing is what decides whether a code is still alive when you reach the Settings panel, so the fastest habit is not to chase announcements yourself but to keep [the homepage code list](/) open: it tracks each new code as it lands, and the status badge on every row tells you straight away whether it is still Active. When a fresh one appears, redeem it that same session rather than saving it for later."
+      "body": "New YBA codes do not arrive on a schedule. They are released around game updates, milestones and seasonal events, and the developers announce them first in [the game's own Discord server](https://discord.com/invite/yba) — by the time a fan site lists one, it has often been live for a while.",
+      "items": [
+        {
+          "title": "Timing decides whether a code is still alive",
+          "body": "Once you know how to redeem codes in YBA, timing is what decides whether a code is still alive when you reach the Settings panel."
+        },
+        {
+          "title": "Keep the homepage list open, not the announcement feed",
+          "body": "The fastest habit is not to chase announcements yourself but to keep [the homepage code list](/) open: it tracks each new code as it lands, and the status badge on every row tells you straight away whether it is still Active. When a fresh one appears, redeem it that same session rather than saving it for later."
+        }
+      ]
     },
     {
       "id": "lucky-arrow-codes",
       "title": "Lucky arrow and special item codes",
-      "body": "Most codes hand out the everyday rewards — a standard arrow, a Rokakaka, a short EXP boost. [YBA lucky arrow codes](/lucky-arrow-codes/) are the exception worth watching for: instead of an ordinary arrow, they give the Lucky Arrow, a rarer item whose stand roll has a far better chance of turning up something special. Because that reward is scarcer, lucky arrow codes tend to appear around bigger updates and events rather than routine patches, and they retire like any other code once the developers drop them. Before spending a trip into the Settings menu on one, check [the homepage list](/) — lucky arrow codes sit there alongside the ordinary ones, each with its own status badge, so an Active badge means the code is still worth typing and an Expired badge means it is already gone."
+      "body": "Most codes hand out the everyday rewards — a standard arrow, a Rokakaka, a short EXP boost. [YBA lucky arrow codes](/lucky-arrow-codes/) are the exception worth watching for: instead of an ordinary arrow, they give the Lucky Arrow, a rarer item whose stand roll has a far better chance of turning up something special.",
+      "items": [
+        {
+          "title": "Why they are rarer drops",
+          "body": "Because that reward is scarcer, lucky arrow codes tend to appear around bigger updates and events rather than routine patches, and they retire like any other code once the developers drop them."
+        },
+        {
+          "title": "Check the badge before you type",
+          "body": "Before spending a trip into the Settings menu on one, check [the homepage list](/) — lucky arrow codes sit there alongside the ordinary ones, each with its own status badge, so an Active badge means the code is still worth typing and an Expired badge means it is already gone."
+        }
+      ]
     },
     {
       "id": "code-rules",
       "title": "Two rules about the codes themselves",
-      "body": "Two properties of YBA codes explain most failed redemptions, and both are worth knowing before you type anything."
+      "body": "Two properties of YBA codes explain most failed redemptions, and both are worth knowing before you type anything.",
+      "table": {
+        "caption": "The two rules behind most failed redemptions",
+        "columns": ["Rule", "What it means"],
+        "rows": [
+          { "cells": ["Codes are case sensitive", "Enter the code with the exact capitalisation it was released with"] },
+          { "cells": ["One redemption per account", "A code your account has claimed returns 'already used' the second time"] }
+        ]
+      }
     },
     {
       "id": "case-sensitivity",
@@ -66,12 +94,39 @@
     {
       "id": "finding-the-menu",
       "title": "Where the code box lives, in seconds",
-      "body": "Players most often go looking for the redemption box mid-game, so here is the location without the walkthrough. On both mobile and PC, the three-line menu icon sits in the bottom-right corner of the screen while you are in the world. Tap it, open Settings, and the code box is at the bottom of that panel. The corner position never moves, so once you have found it once, finding it again takes seconds. That consistency is the quiet payoff of how to redeem codes in YBA: the box has stayed in that same corner and panel for years, so the habit you build now carries over to every future code drop."
+      "body": "Players most often go looking for the redemption box mid-game, so here is the location without the walkthrough.",
+      "items": [
+        {
+          "title": "Bottom-right corner, mobile and PC alike",
+          "body": "On both mobile and PC, the three-line menu icon sits in the bottom-right corner of the screen while you are in the world."
+        },
+        {
+          "title": "Tap → Settings → the code box",
+          "body": "Tap it, open Settings, and the code box is at the bottom of that panel."
+        },
+        {
+          "title": "It never moves",
+          "body": "The corner position never moves, so once you have found it once, finding it again takes seconds."
+        },
+        {
+          "title": "Why the habit pays off",
+          "body": "That consistency is the quiet payoff of how to redeem codes in YBA: the box has stayed in that same corner and panel for years, so the habit you build now carries over to every future code drop."
+        }
+      ]
     },
     {
       "id": "troubleshooting",
       "title": "When a code fails",
       "body": "A failed redemption always comes back with one of three messages, and each one points to a different cause. Reading the message first saves you from guessing.",
+      "table": {
+        "caption": "The three failure messages at a glance",
+        "columns": ["Message", "What it means", "What to do"],
+        "rows": [
+          { "cells": ["Invalid code", "Usually a typo or wrong capitalisation", "Copy the code fresh from the homepage list and retry"] },
+          { "cells": ["Expired", "The developers retired the code", "Pick a code still marked Active on the homepage"] },
+          { "cells": ["Already used", "Your account redeemed it before", "Nothing to fix — the reward was already delivered"] }
+        ]
+      },
       "items": [
         {
           "title": "'Invalid code'",

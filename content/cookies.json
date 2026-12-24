@@ -15,6 +15,14 @@
       "id": "what-the-site-stores",
       "title": "What this site stores",
       "body": "The site is a reading page: everything you use it for, from checking whether a code has expired to deciding which reward item to claim, happens as plain text on one page.",
+      "aside": {
+        "title": "Cookies set by this site",
+        "points": [
+          "None — no advertising or tracking cookies are set",
+          "Codes are copied as plain text; nothing is sent to Roblox from here",
+          "No accounts, so nothing is tied to a player"
+        ]
+      },
       "items": [
         {
           "title": "Plain links only",
@@ -26,6 +34,14 @@
       "id": "contact-form",
       "title": "Contact form data",
       "body": "The one place you can give us data is the message form on the contact page, and the site's own backend keeps that message for the owner.",
+      "aside": {
+        "title": "What a message keeps",
+        "points": [
+          "One thing only: the message you send",
+          "Message text plus an optional reply address",
+          "Held by the site's backend for the owner"
+        ]
+      },
       "items": [
         {
           "title": "What a message includes",
@@ -37,6 +53,13 @@
       "id": "external-sites",
       "title": "Sites this one links to",
       "body": "Internal links stay on Yba Codes; the pages about the game may point outward.",
+      "aside": {
+        "title": "Leaving this site",
+        "points": [
+          "Internal links stay on Yba Codes",
+          "Roblox and the community wiki follow their own policies"
+        ]
+      },
       "items": [
         {
           "title": "External pages follow their own rules",
@@ -48,6 +71,14 @@
       "id": "clearing-data",
       "title": "Controlling what your browser keeps",
       "body": "Because the site sets no tracking cookies, there is nothing here to opt out of. Your browser's normal controls are the only ones that matter.",
+      "aside": {
+        "title": "Where control lives",
+        "points": [
+          "Your browser's own settings are the controls that matter",
+          "Questions and removals go through the contact form",
+          "The privacy policy covers the personal-data side"
+        ]
+      },
       "items": [
         {
           "title": "Questions about this policy",

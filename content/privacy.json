@@ -3,6 +3,7 @@
   "description": "What Yba Codes collects, what it keeps, and how to ask for a message to be deleted. No advertising or tracking cookies.",
   "h1": "Privacy Policy",
   "heroText": "This site is a codes reference, not an account service: it collects nothing beyond the message you choose to send through the contact form.",
+  "lastUpdated": "2026-12-23",
   "ctas": [],
   "sections": [
     {
@@ -34,6 +35,7 @@
   "schema": {
     "@context": "https://schema.org",
     "@type": "Article",
+    "dateModified": "2026-12-23",
     "headline": "Privacy Policy — Yba Codes",
     "author": {
       "@type": "Organization",

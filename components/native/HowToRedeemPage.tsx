@@ -36,6 +36,21 @@ export default function HowToRedeemPage({ route, content, config }: PageProps) {
                   <Md text={section.body} />
                 </p>
               ) : null}
+              {section.id === "finding-the-menu" ? (
+                <figure className="screen-map">
+                  <div className="screen-frame">
+                    <span className="screen-tag">Game screen</span>
+                    <span className="menu-glyph" aria-hidden="true"><i /><i /><i /></span>
+                  </div>
+                  <div className="screen-frame">
+                    <span className="screen-tag">Settings panel</span>
+                    <span className="code-slot">Code redemption box ↓</span>
+                  </div>
+                  <figcaption>
+                    The three-line menu icon stays in the bottom-right corner on mobile and PC alike; the code box sits at the bottom of the Settings panel.
+                  </figcaption>
+                </figure>
+              ) : null}
               {section.items?.length ? (
                 section.id === "redemption-steps" ? (
                   <ol className="steps">
@@ -58,6 +73,27 @@ export default function HowToRedeemPage({ route, content, config }: PageProps) {
                     </div>
                   ))
                 )
+              ) : null}
+              {section.table ? (
+                <table className="guide-table">
+                  {section.table.caption ? <caption>{section.table.caption}</caption> : null}
+                  <thead>
+                    <tr>
+                      {section.table.columns.map((column) => (
+                        <th key={column} scope="col">{column}</th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {section.table.rows.map((row) => (
+                      <tr key={row.cells.join("|")}>
+                        {row.cells.map((cell, index) => (
+                          <td key={index}>{cell}</td>
+                        ))}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
               ) : null}
             </div>
           </section>

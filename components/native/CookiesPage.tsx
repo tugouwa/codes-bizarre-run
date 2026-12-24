@@ -27,21 +27,35 @@ export default function CookiesPage({ route, content, config }: PageProps) {
 
         {content.sections.map((section: PageSection) => (
           <section className="ss-section prose" key={section.id} id={section.id}>
-            <div className="wrap">
-              <h2>{section.title}</h2>
-              {section.body ? (
-                <p>
-                  <Md text={section.body} />
-                </p>
-              ) : null}
-              {section.items?.map((item) => (
-                <div className="item" key={item.title}>
-                  <h3>{item.title}</h3>
+            <div className={section.aside ? "wrap split-cols" : "wrap"}>
+              <div className="section-main">
+                <h2>{section.title}</h2>
+                {section.body ? (
                   <p>
-                    <Md text={item.body} />
+                    <Md text={section.body} />
                   </p>
-                </div>
-              ))}
+                ) : null}
+                {section.items?.map((item) => (
+                  <div className="item" key={item.title}>
+                    <h3>{item.title}</h3>
+                    <p>
+                      <Md text={item.body} />
+                    </p>
+                  </div>
+                ))}
+              </div>
+              {section.aside ? (
+                <aside className="side-note" aria-labelledby={`${section.id}-aside`}>
+                  {section.aside.title ? <h3 id={`${section.id}-aside`}>{section.aside.title}</h3> : null}
+                  <ul>
+                    {section.aside.points.map((point) => (
+                      <li key={point}>
+                        <Md text={point} />
+                      </li>
+                    ))}
+                  </ul>
+                </aside>
+              ) : null}
             </div>
           </section>
         ))}
