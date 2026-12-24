@@ -1,0 +1,101 @@
+{
+  "title": "YBA Lucky Arrow Codes — Working Codes (December 2026)",
+  "description": "Working Lucky Arrow codes for YBA with status and last-checked dates, what each gives, recently expired ones, and where new arrow codes drop first.",
+  "h1": "YBA Lucky Arrow Codes",
+  "heroText": "Every Lucky Arrow code on this page has been checked against a named source and carries its own status badge and last-checked date, so you can copy one and redeem it without wondering whether it still works. Below you will find the working Lucky Arrow codes in the same audited table as the homepage list, filtered to arrow rewards only; the expired arrow codes listed separately; a plain explanation of what the Lucky Arrow actually is; the verified redemption steps; and the places new arrow codes drop first. Like the rest of the site, this is an unofficial fan code list — no developer affiliation — and the table is re-verified by hand every 7 days. This page's check: December 2026.",
+  "ctas": [
+    {
+      "label": "Grab a working Lucky Arrow code",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Full redeem guide",
+      "href": "/how-to-redeem-codes/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "working-arrow-codes",
+      "title": "Working Lucky Arrow codes",
+      "body": "The table below is the homepage code list with one change: it keeps only the codes whose verified reward is a Lucky Arrow. Every row keeps the homepage's audited structure — the code typed exactly as released, a status badge, what the code gives, a clickable link to the source it was verified against, and the date it was last checked. Nothing here is posted on rumour: if a row is on this page, someone followed its source link and confirmed the code on the date shown, and the whole table is re-checked every 7 days. If a row ever fails that check between scheduled passes, it moves down to the expired list rather than quietly staying up here.",
+      "items": [
+        {
+          "title": "The code, exactly as typed",
+          "body": "YBA codes are case sensitive, so a code released in capitals dies if you type it in lowercase. Copy the text straight from the row instead of retyping it — a paste cannot drop a capital or add a stray space, and that is the single most common reason a valid arrow code reports 'invalid code'."
+        },
+        {
+          "title": "The status badge",
+          "body": "Active means the code redeemed successfully for the last person who checked it on the last-checked date. Expired means it no longer redeems for anyone. The badge reflects what the check actually found, not what the source hoped — which is why an Active badge is worth trusting and an Expired badge is worth obeying."
+        },
+        {
+          "title": "What the code gives",
+          "body": "Each row states the reward only as far as its verified source describes it. For arrow codes that usually means the Lucky Arrow itself; where a source adds a detail, the row carries it, and where it does not, the row does not guess."
+        },
+        {
+          "title": "The source link",
+          "body": "Every row links to where the code was verified — an announcement or a tracked official channel. If you ever doubt a row, the link lets you audit it yourself in seconds instead of taking the badge on faith. That per-code traceability is the whole point of this list."
+        },
+        {
+          "title": "The last-checked date",
+          "body": "The date on each row is when that specific code was last verified. A row checked recently with an Active badge is the safest thing on the page to type. This page's own stamp — December 2026 — matches the most recent pass over the full list, so the table and the timestamp agree."
+        },
+        {
+          "title": "A worked example, from row to reward",
+          "body": "Say you are mid-game and someone mentions a fresh arrow code. Open this table, pick a row whose badge reads Active and whose last-checked date is recent, and long-press to copy the code text. Switch to YBA, open the menu in the bottom-right, go to Settings, paste the code into the box at the bottom of the panel, and confirm — the success message tells you the Lucky Arrow landed. If the badge had read Expired, skip that row entirely: a code that failed the last check will fail you too, and typing it only wastes an attempt."
+        }
+      ]
+    },
+    {
+      "id": "what-is-the-lucky-arrow",
+      "title": "What the Lucky Arrow is",
+      "body": "Most YBA codes hand out an ordinary arrow or a Rokakaka. The Lucky Arrow is the exception the arrow codes exist for: a rarer arrow whose stand roll has a far better chance of turning up something special than a standard arrow does. That is the extent of what the site's verified sources state, and it is as far as this page goes. The exact odds behind the Lucky Arrow's stand roll are not published in any source this site verifies, so no numbers are printed here — where a claim about the item is not confirmed, it is left out rather than dressed up. What is confirmed and useful: Lucky Arrow codes are scarcer than ordinary arrow codes, they tend to appear around bigger updates and seasonal events rather than routine patches, and they retire without warning like every other code. That combination is why the table above is worth checking before you spend a trip into the Settings menu on a code you saw secondhand."
+    },
+    {
+      "id": "expired-arrow-codes",
+      "title": "Expired Lucky Arrow codes",
+      "body": "Expired arrow codes are kept in their own list, each carrying the same Expired badge and audited columns as the working table, rather than being deleted. The point is diagnosis. When a code you copied from a chat message or an old post fails, the difference between 'this code is dead' and 'I typed it wrong' decides what you do next — retype it, or give up and take a fresh one. Check the expired list first: if the code appears there with an Expired badge, it was verified as dead on the date shown, and no amount of careful retyping will revive it. Retirements are not scheduled, so a code can drop off the working table at any update; when one does, it is moved down here rather than left up top, which is why a stale arrow code never hides among the Active rows."
+    },
+    {
+      "id": "how-to-redeem",
+      "title": "How to redeem a Lucky Arrow code",
+      "body": "Redemption happens entirely inside YBA's Settings panel, and it is the same three moves for an arrow code as for any other. Launch Your Bizarre Adventure and wait until your character has fully spawned — codes cannot be redeemed from the Roblox loading or main menu, and a code typed too early goes nowhere. Once you are in the world, tap the three-line menu icon in the bottom-right corner of the screen (the same position on phone and PC), and choose Settings from the menu that opens. Scroll to the bottom of the Settings panel to find the code redemption box, paste the code in exactly as it appears in the table above, and confirm. A success message confirms the Lucky Arrow has been added to your account, and each code works once per account. If the redemption fails instead, the message it returns points to the cause — and the full walkthrough, including what each failure message means and how to fix it, lives in the [step-by-step redeem guide](/how-to-redeem-codes/).",
+      "items": [
+        {
+          "title": "If it fails, read the message before retrying",
+          "body": "'Invalid code' usually means a typo or wrong capitalisation, not a dead code — retype it carefully or copy it fresh from the table. 'Expired' means the code is retired, so take a new one from the working rows. 'Already used' means your account claimed it before and there is nothing to fix. The redeem guide covers each case in full."
+        }
+      ]
+    },
+    {
+      "id": "where-new-codes-drop",
+      "title": "Where new Lucky Arrow codes appear first",
+      "body": "New YBA codes are not released on a schedule — they land around game updates, milestones and seasonal events, and Lucky Arrow codes specifically tend to ride the bigger moments. The owner of this site watches the same two official channels on every 7-day check of the table, and both are named here exactly as verified: the game's own Discord server, where the developers announce codes first, and the developer's X feed, where retirements and new drops show up officially. By the time a fan site or chat message mentions an arrow code, it has usually been live for a while, so the fastest habit is not to chase announcements yourself but to keep the table above — and the full homepage list — within reach. Every new arrow code found in those channels gets its own row with its source link and check date before it is posted here. For every non-arrow YBA code, the homepage list is the complete view.",
+      "items": [
+        {
+          "title": "The game's Discord server",
+          "body": "The official YBA Discord is where code announcements land first, and it is one of the two channels monitored each 7-day check. When an arrow code drops around an update or event, this is where it appears before anywhere else."
+        },
+        {
+          "title": "The developer's X feed",
+          "body": "The developer's official X account is the other monitored channel, and it is where both new codes and retirements are posted. A code that suddenly stops working is usually explained here first."
+        }
+      ]
+    },
+    {
+      "id": "unofficial-and-reporting",
+      "title": "Unofficial, and how to report a code",
+      "body": "This is an unofficial fan-made code list. It has no affiliation with, endorsement from, or access inside the developers of Your Bizarre Adventure, and it collects no account details — redemption always happens in your own game client. Because codes can retire between the 7-day checks, the table is honest about its limits: a badge is only as current as its last-checked date, and the source link on each row lets you confirm it yourself. That honesty cuts both ways, and it needs your eyes too. If you type a code from the working table and it fails, or you spot a new Lucky Arrow code in the Discord or on the developer's X feed before this page does, report it through the contact page and the table gets corrected — a dead arrow code removed or a fresh one added with its source and check date. Every report makes the next player's three seconds in the Settings panel succeed."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Why does a Lucky Arrow code sometimes not appear on this page even though it works?",
+      "answer": "A code only gets a row once it has been verified against a named source on a check date — that is what the badge and date certify. A code circulating in chat that has not been confirmed through the monitored official channels yet will appear on the table the moment it passes that check. If you have already redeemed one successfully, report it via the contact page and it will be verified and added with its source."
+    },
+    {
+      "question": "Do Lucky Arrow codes work on accounts that already have a stand?",
+      "answer": "Nothing in the site's verified sources states one way or the other how Lucky Arrow codes behave on accounts that already hold a stand, so no claim is made here. The safest answer is the practical one: copy an Active row, redeem it in-game, and the game's own response is the authority."
+    }
+  ]
+}
