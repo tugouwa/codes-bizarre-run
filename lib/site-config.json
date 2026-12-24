@@ -164,6 +164,17 @@
       "navLabel": "How to redeem",
       "lastModified": "2026-12-23",
       "canonical": "/how-to-redeem-codes/"
+    },
+    {
+      "path": "/lucky-arrow-codes/",
+      "contentKey": "lucky-arrow-codes",
+      "role": "guide",
+      "title": "YBA Lucky Arrow Codes — Working Codes (December 2026)",
+      "description": "Working Lucky Arrow codes for YBA with status and last-checked dates, what each gives, recently expired ones, and where new arrow codes drop first.",
+      "index": true,
+      "navLabel": "Lucky Arrow Codes",
+      "lastModified": "2026-12-24",
+      "canonical": "/lucky-arrow-codes/"
     }
   ],
   "nav": [
@@ -174,6 +185,10 @@
     {
       "label": "How to redeem",
       "href": "/how-to-redeem-codes/"
+    },
+    {
+      "label": "Lucky Arrow Codes",
+      "href": "/lucky-arrow-codes/"
     },
     {
       "label": "Contact",
@@ -851,9 +866,13 @@
         },
         {
           "label": "How to redeem",
-          "href": "/how-to-redeem-codes/"
-        }
-      ]
+     "href": "/how-to-redeem-codes/"
+    },
+    {
+     "label": "Lucky Arrow codes",
+     "href": "/lucky-arrow-codes/"
+    }
+   ]
     },
     {
       "title": "Site",
